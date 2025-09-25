@@ -2123,11 +2123,11 @@ do -- Example UI
 	["PickedGender"] = true,
 	["Power"] = "Stone Breathing",
 	["KeyBinds"] = {
-		["Move2"] = "Serpentinite Bipolar",
-		["Move6"] = "Upper Smash",
-		["Move1"] = "Rapid Conquest",
-		["Move4"] = "Arcs Of Justice",
-		["Move5"] = "Whirlstorm",
+		["Move2"] = "Dancing Flash",
+		["Move6"] = "Sapphire Sun",
+		["Move1"] = "Sun Ray Thrust",
+		["Move4"] = "Azure Universe",
+		["Move5"] = "Cobalt Rift",
 		["Move3"] = "Solar Dragon Haze"
 	},
 	["Candy"] = 0,
